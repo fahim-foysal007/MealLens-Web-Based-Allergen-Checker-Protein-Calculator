@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Food </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <header>
+        <div class="header-inner">
+            <a class="logo" href="index.html">MealLens</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+					<li><a href="login.html">Sign In</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="restaurants.html">Restaurants</a></li>
+                    <li><a href="explore.html" class="active">Explore Food</a></li>
+                    <li><a href="check.html">Check Food</a></li>
+                    <li><a href="protein-calculator.html">Protein Calculator</a></li>
+                    <li><a href="about.html">About</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <nav class="subnav" >
+            <ul>
+                <li><a href="explore.html" class="active" ">Search Food</a></li>
+                <li><a href="food-details.html">Food Details</a></li>
+                
+            </ul>
+        </nav>
+        <h1>Explore Food</h1>
+        <form class="search-form wide" >
+            <div>
+                <label for="foodSearch">Food name or keyword:</label>
+                <input type="search" id="foodSearch" name="foodSearch">
+            </div>
+            <div>
+                <label for="category">Food Category:</label>
+                <select id="category" name="category">
+                    <option value="">All categories</option>
+                    <option value="rice">Rice dishes</option>
+                    <option value="curry">Curries</option>
+                    <option value="snack">Snacks</option>
+                    <option value="soup">Soups and dal</option>
+                </select>
+            </div>
+            <div>
+                <label for="restaurantFilter">Restaurant:</label>
+                <select id="restaurantFilter" name="restaurantFilter">
+                    <option value="">All restaurants</option>
+                    <option value="dhakaspice">Dhaka Spice House</option>
+                    <option value="padma">Padma Kitchen</option>
+                    <option value="greenbowl">Green Bowl Cafe</option>
+                </select>
+            </div>
+            <div>
+                <fieldset>
+                    <legend>Dietary Filter</legend>
+                    <label class="inline"><input type="checkbox" name="dietTag" value="halal">Halal</label>
+                    <label class="inline"><input type="checkbox" name="dietTag" value="vegetarian">Vegetarian</label>
+                    <label class="inline"><input type="checkbox" name="dietTag" value="vegan">Vegan</label>
+                </fieldset>
+            </div>
+            <div>
+                <button type="submit">Search</button>
+                <button type="reset" class="secondary">Clear</button>
+            </div>
+        </form>
+
+        <h2>Search Results</h2>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Food</th>
+                    <th>Restaurant</th>
+                    <th>Category</th>
+                    <th>Tags</th>
+                    <th>Profile Check</th>
+                    <th>Details</th>
+                </tr>
+                <tr>
+                    <td>.. </td>
+                    <td>..</td>
+                    <td>..</td>
+                    <td><span class="tag">..</span></td>
+                    <td><span class="badge avoid"> ..</span></td>
+                    <td><a href="food-details.html">View</a></td>
+                </tr>
+                <tr>
+                    <td>.. </td>
+                    <td>..</td>
+                    <td>..</td>
+                    <td><span class="tag">..</span></td>
+                    <td><span class="badge avoid"> ..</span></td>
+                    <td><a href="food-details.html">View</a></td>
+                </tr>
+                <tr>
+                    <td>.. </td>
+                    <td>..</td>
+                    <td>..</td>
+                    <td><span class="tag">..</span></td>
+                    <td><span class="badge avoid"> ..</span></td>
+                    <td><a href="food-details.html">View</a></td>
+                </tr>
+               <tr>
+                    <td>.. </td>
+                    <td>..</td>
+                    <td>..</td>
+                    <td><span class="tag">..</span></td>
+                    <td><span class="badge avoid"> ..</span></td>
+                    <td><a href="food-details.html">View</a></td>
+                </tr>
+            </table>
+        </div>
+    </main>
+
+   
+    <footer>
+        <p>
+            © 2026 MealLens. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>

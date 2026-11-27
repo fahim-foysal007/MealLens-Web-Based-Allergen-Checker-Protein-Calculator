@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <header>
+        <div class="header-inner">
+            <a class="logo" href="index.html">MealLens</a>
+            <nav >
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+					 <li><a href="login.html" class="active" >Sign In</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="restaurants.html">Restaurants</a></li>
+                    <li><a href="explore.html">Explore Food</a></li>
+                    <li><a href="check.html">Check Food</a></li>
+                    <li><a href="protein-calculator.html">Protein Calculator</a></li>
+                    <li><a href="about.html">About</a></li>
+                   
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <h1>Sign In</h1>
+        <form id="loginForm" >
+            <fieldset>
+                <legend>Your Account</legend>
+
+                <label for="loginContact">Email or Phone Number:</label>
+                <input type="text" id="loginContact" name="loginContact" required>
+                <div class="error" id="loginError"></div>
+
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" name="loginPassword" required>
+            </fieldset>
+
+            <button type="submit" id="signInBtn">Sign In</button>
+            <p><a href="login.html">Forgot Password?</a></p>
+        </form>
+        <p>New to MealLens? <a href="register.html">Create an account</a></p>
+        
+          </main>
+
+    
+    <footer>
+        <p>
+            © 2026 MealLens. All rights reserved.
+        </p>
+    </footer>
+</body>
+
+</html>

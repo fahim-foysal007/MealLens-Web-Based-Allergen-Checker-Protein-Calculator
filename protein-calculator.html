@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Calculator - MealLens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+        <div class="header-inner">
+            <a class="logo" href="index.html">MealLens</a>
+            <nav >
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+					<li><a href="login.html">Sign In</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="restaurants.html">Restaurants</a></li>
+                    <li><a href="explore.html">Explore Food</a></li>
+                    <li><a href="check.html">Check Food</a></li>
+                    <li><a href="protein-calculator.html" class="active" >Protein Calculator</a></li>
+                    <li><a href="about.html">About</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+
+        <h1>Daily Protein Calculator</h1>
+
+        <p>Calculate how much protein you need every day.</p>
+
+        <form id="proteinForm">
+
+            <h2>Your Details</h2>
+
+            <label>Body Weight:</label>
+            <input type="number" id="calcWeight" value="50" required>
+
+            <br><br>
+
+            <label>Weight Unit:</label>
+            <select id="calcUnit">
+                <option value="kg">kg</option>
+                <option value="lb">lb</option>
+            </select>
+
+            <br><br>
+
+            <label>Activity Level:</label>
+            <select id="calcActivity">
+                <option value="sedentary">Sedentary</option>
+                <option value="light">Lightly Active</option>
+                <option value="moderate">Moderately Active</option>
+                <option value="very">Very Active</option>
+            </select>
+
+            <br><br>
+
+            <label>Fitness Goal:</label>
+            <select id="calcGoal">
+                <option value="maintain">Maintain</option>
+                <option value="gain">Muscle Gain</option>
+                <option value="loss">Weight Loss</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Calculate</button>
+
+        </form>
+
+        <h2>Estimated Daily Protein Target</h2>
+
+        <div class="result">
+            <h2>60 g per day</h2>
+            <p>50 kg × 1.2 g protein</p>
+        </div>
+
+        <h2>Protein Factors</h2>
+
+        <table border="1">
+
+            <tr>
+                <th>Activity Level</th>
+                <th>Maintain</th>
+                <th>Muscle Gain</th>
+                <th>Weight Loss</th>
+            </tr>
+
+            <tr>
+                <td>Sedentary</td>
+                <td>0.8</td>
+                <td>1.2</td>
+                <td>1.0</td>
+            </tr>
+
+            <tr>
+                <td>Lightly Active</td>
+                <td>1.0</td>
+                <td>1.4</td>
+                <td>1.2</td>
+            </tr>
+
+            <tr>
+                <td>Moderately Active</td>
+                <td>1.2</td>
+                <td>1.6</td>
+                <td>1.4</td>
+            </tr>
+
+            <tr>
+                <td>Very Active</td>
+                <td>1.4</td>
+                <td>1.8</td>
+                <td>1.6</td>
+            </tr>
+
+        </table>
+
+        <p>
+            This is a general estimate, not medical advice.
+        </p>
+
+    </main>
+
+ 
+    <footer>
+        <p>
+            © 2026 MealLens. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

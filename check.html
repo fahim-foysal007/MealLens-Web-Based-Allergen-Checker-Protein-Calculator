@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+         <a class="logo" href="index.html">MealLens</a>
+         <nav>
+            <ul>
+                    <li><a href="index.html">Home</a></li>
+					<li><a href="login.html">Sign In</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="restaurants.html">Restaurants</a></li>
+                    <li><a href="explore.html">Explore Food</a></li>
+                    <li><a href="check.html" class="active" >Check Food</a></li>
+                    <li><a href="protein-calculator.html">Protein Calculator</a></li>
+                    <li><a href="about.html">About</a></li>
+                    
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <nav class="subnav">
+            <ul>
+                <li><a href="check.html" class="active" >Check Food</a></li>
+                <li><a href="alternatives.html">Alternatives</a></li>
+                <li><a href="recommendations.html">Recommendations</a></li>
+            </ul>
+        </nav>
+
+        <h1>Check Food Against Your Profile</h1>
+
+        <p>
+            Select a food item to check its ingredients against your
+            saved allergies and dietary preferences.
+        </p>
+
+        <div class="notice">
+            <h3>Your Food Restrictions</h3>
+            <p><b>Allergies:</b></p>
+            <p><b>Dietary Preference:</b> </p>
+            <p><a href="profile.html">Update My Profile</a></p>
+        </div>
+
+       
+<form id="checkForm">
+
+    <fieldset>
+        <legend>Select Restaurant and Food</legend>
+
+        <label for="selectRestaurant">Select Restaurant:</label>
+        <select id="selectRestaurant" name="selectRestaurant" required>
+            <option value="">Choose a restaurant</option>
+            <option value="dhaka-spice">Restaurant 1 </option>
+            <option value="padma-kitchen">Restaurant 2</option>
+            <option value="green-bowl">Restaurant 3</option>
+        </select>
+
+        <br><br>
+
+        <label for="selectFood">Select Food:</label>
+        <select id="selectFood" name="selectFood" required>
+            <option value="">Choose a food item</option>
+            <option value="biryani">Item 1</option>
+            <option value="fuchka">Item 2</option>
+            <option value="bhuna">Item 3</option>
+            <option value="khichuri">Item 4</option>
+        </select>
+
+        <div class="error" id="foodError"></div>
+
+    </fieldset>
+
+    <button type="submit">Check Food</button>
+
+</form>
+
+
+        <h2>Checking Result</h2>
+
+        <p class="sample-note">
+            Result based on your saved allergy profile.
+        </p>
+
+        <div class="result avoid">
+
+            <h3>Verdict: <span> </span></h3>
+
+            <p>
+                <b>Food:</b> 
+            </p>
+
+            <p>
+                <strong>Reason:</strong> 
+            </p>
+
+            <h3>Matched Ingredients</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Detected Allergen</th>
+                    </tr>
+                    <tr>
+                        <td>..</td>
+                        <td>..</td>
+                    </tr>
+                    <tr>
+                        <td>..</td>
+                        <td>..</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p><a href="alternatives.html">See Alternative Foods</a></p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+            © 2026 MealLens. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a class="logo" href="index.html">MealLens</a>
+            <nav >
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+					<li><a href="login.html">Sign In</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                    <li><a href="restaurants.html" class="active" >Restaurants</a></li>
+                    <li><a href="explore.html">Explore Food</a></li>
+                    <li><a href="check.html">Check Food</a></li>
+                    <li><a href="protein-calculator.html">Protein Calculator</a></li>
+                    <li><a href="about.html">About</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <nav class="subnav" >
+            <ul>
+                <li><a href="restaurants.html" class="active" >Restaurant List</a></li>
+                <li><a href="menu.html">Restaurant Menu</a></li>
+            </ul>
+        </nav>
+        <h1>Restaurants</h1>
+        <form class="search-form wide" method="get">
+            <div>
+                <label for="restSearch">Search by name or location:</label>
+                <input type="search" id="restSearch" name="restSearch" placeholder="Example: Dhanmondi">
+            </div>
+            <div>
+                <button type="submit">Search</button>
+            </div>
+        </form>
+        <p class="sample-note">Showing active restaurants only.</p>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Dhaka Spice House</h3>
+                <p><strong>Location:</strong> Dhanmondi, Dhaka</p>
+                <p><strong>Status:</strong> Active</p>
+                <a class="button" href="menu.html">View Menu</a>
+            </div>
+            <div class="card">
+                <h3>Padma Kitchen</h3>
+                <p><strong>Location:</strong> Banani, Dhaka</p>
+                <p><strong>Status:</strong> Active</p>
+                <a class="button" href="menu.html">View Menu</a>
+            </div>
+            <div class="card">
+                <h3>Green Bowl Cafe</h3>
+                <p><strong>Location:</strong> Mirpur, Dhaka</p>
+                <p><strong>Status:</strong> Active</p>
+                <a class="button" href="menu.html">View Menu</a>
+            </div>
+            <div class="card">
+                <h3>River View Grill</h3>
+                <p><strong>Location:</strong> Uttara, Dhaka</p>
+                <p><strong>Status:</strong> Active</p>
+                <a class="button" href="menu.html">View Menu</a>
+            </div>
+        </div>
+        <p class="sample-note">Example of an empty search: "No restaurant matches your search. Try another name or location."</p>
+    </main>
+
+    
+    <footer>
+        <p>
+            © 2026 MealLens. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+
+</html>
